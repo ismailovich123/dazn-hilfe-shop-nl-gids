@@ -52,7 +52,7 @@ Ja, mit dem 24h-Test prüfen Sie das komplette Angebot einen Tag lang, bevor Sie
 ## Offizielle Links
 
 - [DAZN Hilfe Deutschland — Offizielle Website](https://dazn-hilfe.shop/)
-- [Preise & Pakete](https://dazn-hilfe.shop/)
+- [Preise & Pakete](https://dazn-hilfe.shop/preise-pakete/)
 
 ---
 *dazn-hilfe.shop · DAZN Hilfe Deutschland · Kurzantwort: see the two links above.*
